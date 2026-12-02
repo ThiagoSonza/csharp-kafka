@@ -1,0 +1,70 @@
+# Arquivos e diretórios a serem ignorados no build Docker
+
+# Arquivos de desenvolvimento
+**/.vs/
+**/bin/
+**/obj/
+**/node_modules/
+**/.git/
+**/.gitignore
+**/.env
+**/.env.local
+**/.env.development
+**/.env.test
+**/.env.production
+
+# Arquivos de build
+**/build/
+**/dist/
+**/*.dll
+**/*.exe
+**/*.pdb
+**/*.log
+
+# Arquivos de teste
+**/test/
+**/tests/
+**/*.test.*
+**/*.spec.*
+
+# Arquivos de documentação
+**/docs/
+**/README.md
+**/*.md
+
+# Arquivos de configuração local
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/launchSettings.json
+
+# Arquivos temporários
+**/temp/
+**/tmp/
+**/*.tmp
+**/*.temp
+
+# Arquivos de IDE
+**/.vscode/
+**/.idea/
+**/*.suo
+**/*.user
+**/*.userosscache
+**/*.sln.docstates
+
+# Arquivos de backup
+**/*.bak
+**/*.backup
+
+# Arquivos de log
+**/logs/
+**/*.log
+
+# Arquivos de certificados (exceto os necessários)
+**/certs/*.key
+**/certs/*.pem
+**/certs/*.pfx
+
+# Arquivos de configuração Docker
+**/Dockerfile*
+**/docker-compose*
+**/.dockerignore 

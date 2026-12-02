@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KakfaIntegration.Consumer/KakfaIntegration.Consumer.csproj" />
+  <Project Path="KakfaIntegration.Producer/KakfaIntegration.Producer.csproj" />
+</Solution>
